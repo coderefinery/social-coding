@@ -138,7 +138,7 @@ flowchart TB
 
     P -.->|"What I want for my repo"| C
     CL -.->|"What the pasted snippet uses"| C
-    WC -.->|"Fine only as a separate library"| C
+    WC -.->|"What my dynamically linked library uses<br/>(shipped as a separate file)"| C
 
     classDef pass fill:#e6ffe6,stroke:#2b8a3e,stroke-width:2px,color:#1b4332;
     classDef copyleft fill:#fff9db,stroke:#f59f00,stroke-width:2px,color:#5c3c00;
@@ -529,7 +529,7 @@ You are developing a software application that imports or links against an exter
 
 * **Alternatives if you want to stay permissive**:
   * Find a permissively licensed alternative library.
-  * Use an **LGPL** library instead: with dynamic linking, your own code can stay permissive, provided you keep its notices and do not restrict users from modifying the library or reverse engineering to debug those modifications.
+  * Use an **LGPL** library instead: with dynamic linking, your own code can stay permissive. This is the dynamically linked library in the [Motivation](#motivation) diagram. If you ship the library with your software, include its license text and notices, make its source code available, and let users replace it with a modified version. Your terms must not forbid reverse engineering to debug such changes.     
   * Use an **EUPL-1.2** library through dynamic linking: Commission guidance says this does not make your program a derivative work (guidance, not case law). Static linking or copying EUPL code is treated as a combined work.
   * Call a GPL tool as a **separate program** (e.g., via the command line) rather than importing it. This is generally treated as two programs communicating, not a combined work.
 
