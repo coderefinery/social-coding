@@ -1,0 +1,483 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "LearningResource",
+  "@id": "https://coderefinery.github.io/social-coding",
+  "description": "We motivate and give an overview over software and data licensing and software citation best practices.",
+  "keywords": "software licensing, software citation",
+  "name": "Social coding and open software - What can you do to get credit for your code and allow reuse? - CodeRefinery lesson",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "CodeRefinery"
+    },
+    {
+      "@type": "Person",
+      "name": "Radovan Bast"
+    },
+    {
+      "@type": "Person",
+      "name": "Kjartan Thor Wikfeldt"
+    },
+    {
+      "@type": "Person",
+      "name": "Johan Hellsvik"
+    },
+    {
+      "@type": "Person",
+      "name": "Richard Darst"
+    },
+    {
+      "@type": "Person",
+      "name": "Sabry Razick"
+    },
+    {
+      "@type": "Person",
+      "name": "Jyry Suvilehto"
+    },
+    {
+      "@type": "Person",
+      "name": "Anne Fouilloux"
+    },
+    {
+      "@type": "Person",
+      "name": "Oxana Smirnova"
+    },
+    {
+      "@type": "Person",
+      "name": "Lucy Whalley"
+    },
+    {
+      "@type": "Person",
+      "name": "Enrico Glerean"
+    }
+  ],
+  "about": "We motivate and give an overview over software and data licensing and software citation best practices.",
+  "audience": "",
+  "competencyRequired": "",
+  "educationalLevel": "Beginner",
+  "identifier": "https://doi.org/10.5281/zenodo.16410766",
+  "inLanguage": "en-UK",
+  "learningResourceType": "lesson",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "teaches": "",
+  "url": "https://coderefinery.github.io/social-coding",
+  "accessibilitySummary": "",
+  "isPartOf": "https://coderefinery.org",
+  "version": "2026-08-10"
+}
+</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software licensing in practice &mdash; Social coding and open software</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+      <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=949a1ff5" />
+      <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+      <link rel="stylesheet" type="text/css" href="../_static/sphinx_lesson.css?v=e9df6548" />
+      <link rel="stylesheet" type="text/css" href="../_static/term_role_formatting.css?v=4194e21c" />
+      <link rel="stylesheet" type="text/css" href="../_static/sphinx_rtd_theme_ext_color_contrast.css?v=01954304" />
+      <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+
+  
+    <link rel="shortcut icon" href="../_static/coderefinery.ico"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=187304be"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="../_static/copybutton.js?v=582ca9e2"></script>
+      <script src="../_static/minipres.js?v=a0d29692"></script>
+      <script>let toggleHintShow = 'Click to show';</script>
+      <script>let toggleHintHide = 'Click to hide';</script>
+      <script>let toggleOpenOnPrint = 'true';</script>
+      <script src="../_static/togglebutton.js?v=b8b12719"></script>
+      <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+      <script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+      <script>mermaid.initialize({startOnLoad:true});</script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex/" />
+    <link rel="search" title="Search" href="../search/" />
+    <link rel="next" title="Software citation" href="../software-citation/" />
+    <link rel="prev" title="Social coding" href="../social-coding/" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../" class="icon icon-home">
+            Social coding and open software
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search/" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">The lesson</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../social-coding/">Social coding</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Software licensing in practice</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#what-is-a-software-license">What is a software license?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#five-steps-to-license-your-code">Five steps to license your code</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#step-1-check-that-you-are-allowed-to-decide">Step 1: Check that you are allowed to decide</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#step-2-did-you-include-anything-that-belongs-to-others">Step 2: Did you include anything that belongs to others?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#step-3-pick-a-license">Step 3: Pick a license</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#step-4-add-the-license-to-your-repository">Step 4: Add the license to your repository</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#step-5-check-it-and-keep-it-true">Step 5: Check it, and keep it true</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#exercise">Exercise</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#do-i-need-to-read-more">Do I need to read more?</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../software-citation/">Software citation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../sharing-data/">Sharing data</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../exercises/">List of exercises</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guide/">Instructor guide</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">About</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://coderefinery.org/lessons/core/">All lessons</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://coderefinery.org/">CodeRefinery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reusing/">Reusing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../">Social coding and open software</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Software licensing in practice</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com/coderefinery/social-coding/blob/main/content/software-licensing.md" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="software-licensing-in-practice">
+<h1>Software licensing in practice<a class="headerlink" href="#software-licensing-in-practice" title="Link to this heading"></a></h1>
+<div class="admonition-objectives objectives admonition" id="objectives-0">
+<p class="admonition-title">Objectives</p>
+<ul class="simple">
+<li><p>Know what happens if you publish code without a license</p></li>
+<li><p>Tell the three families of open-source licenses apart</p></li>
+<li><p>Add a license to your own repository</p></li>
+</ul>
+</div>
+<div class="admonition-limitations-and-context-of-this-lesson discussion important admonition" id="discussion-0">
+<p class="admonition-title">Limitations and context of this lesson</p>
+<p>This lesson is practical educational material for researchers and research software engineers. It is <strong>not formal legal advice</strong>.</p>
+<ul class="simple">
+<li><p><strong>Countries differ:</strong> EU directives set only minimum requirements in some areas. Member States implement them differently and may add national rules not covered here. For example, some Member States let university researchers retain ownership of the programs they write, instead of applying the employer rule in Art. 2(3) of Directive 2009/24/EC.</p></li>
+<li><p><strong>Institutions differ:</strong> Employment contracts, grant agreements, and university policies heavily influence who owns software and how it can be licensed.</p></li>
+<li><p><strong>Scope:</strong> This lesson covers only the general principles of open-source reuse, copyright scope, and software adaptation.</p></li>
+</ul>
+<p><strong>When to ask for legal advice:</strong> The background knowledge you gain from this lesson will help you spot when to contact your institution’s legal services. It will also help you ask more detailed and to-the-point questions when you do.</p>
+<p>References for further reading:</p>
+<ul class="simple">
+<li><p><a class="reference external" href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0024">EU Directive 2009/24/EC on the legal protection of computer programs</a></p></li>
+<li><p><a class="reference external" href="https://www.copyright.gov/comp3/">Compendium of U.S. Copyright Office Practices (3rd Ed.), Chapter 700, Section 721: Computer Programs</a></p></li>
+<li><p><a class="reference external" href="https://xzfg.moj.gov.cn/">Chinese Regulations on Computer Software Protection (search for “计算机软件保护条例”)</a></p></li>
+<li><p><a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/eupl/solution/licensing-assistant/find-and-compare-software-licenses">Joinup Licensing Assistant (JLA)</a></p></li>
+<li><p><a class="reference external" href="https://reuse.software/">FSFE REUSE Initiative</a></p></li>
+<li><p><a class="reference external" href="https://www.researchsoft.org/software-policies/">Research Software Alliance Policy Directory</a></p></li>
+</ul>
+</div>
+<p>In this lesson, we learn why it is important to include a license, why
+the right license matters, and how to mix and match code from different
+sources without breaking the law.</p>
+<p>There are three parts to this lesson. We only cover the first one here:</p>
+<ol class="arabic simple">
+<li><p><strong>Software licensing in practice (this lesson):</strong> the minimum you need to license your code and reuse code from others.</p></li>
+<li><p><strong><a class="reference external" href="software-licensing-choosing.md"><span class="xref myst">Choosing a software license</span></a> (focusing on Joinup Licensing Assistant - JLA):</strong> what copyright protects, and which license fits your situation, with nine worked scenarios.</p></li>
+<li><p><strong><a class="reference external" href="software-licensing-compliance.md"><span class="xref myst">Applying a license and checking compliance</span></a> (technical implementation and checks):</strong> how to mark your files, and how to check your licenses automatically.</p></li>
+</ol>
+<style>
+table.wrap-table td, table.wrap-table th { white-space: normal !important; }
+</style><section id="what-is-a-software-license">
+<h2>What is a software license?<a class="headerlink" href="#what-is-a-software-license" title="Link to this heading"></a></h2>
+<p><strong>Code without a license is “All Rights Reserved”.</strong> Others may not copy, change, or
+share it, even if it is publicly available online. A license is how the copyright holder gives
+that permission, and on what terms.</p>
+<p><strong>Open-source licenses</strong> let anyone use, change, and share the code. Almost
+all of them ask people to keep your copyright notice. They come in three families. The
+one you choose for your code decides how others may distribute it as part of their product:</p>
+<div class="mermaid">
+            %%{init: {'themeVariables': { 'edgeLabelBackground': '#faf5ff', 'fontSize': '16px' }, 'flowchart': { 'rankSpacing': 28, 'nodeSpacing': 30 }}}%%
+
+flowchart TB
+
+  A[&quot;&lt;b&gt;My code&lt;/b&gt;&quot;] --&gt;|&quot;no license&quot;| B[&quot;&lt;b&gt;All Rights Reserved&lt;/b&gt;&lt;br/&gt;Nobody may run,&lt;br/&gt;copy or modify it&quot;]
+  A --&gt;|&quot;I attach an&lt;br/&gt;open-source license&quot;| C[&quot;✅ &lt;b&gt;Others may run and&lt;br/&gt;modify it for own use&lt;/b&gt;&quot;]
+  C --&gt; Q{&quot;When others&lt;br/&gt;distribute my code,&lt;br/&gt;my choice decides:&quot;}
+
+  Q --&gt; D[&quot;&lt;b&gt;If I chose permissive&lt;/b&gt;&lt;br/&gt;&lt;i&gt;MIT, Apache-2.0&lt;/i&gt;&lt;br/&gt;━━━━━━━━&lt;br/&gt;Others may distribute it&lt;br/&gt;inside a product that is&lt;br/&gt;&lt;b&gt;closed source&lt;/b&gt;&quot;]
+  Q --&gt; W[&quot;&lt;b&gt;If I chose weak copyleft&lt;/b&gt;&lt;br/&gt;&lt;i&gt;LGPL, MPL-2.0&lt;/i&gt;&lt;br/&gt;━━━━━━━━&lt;br/&gt;Others may distribute it&lt;br/&gt;inside a product that is&lt;br/&gt;&lt;b&gt;closed source&lt;/b&gt;, but&lt;br/&gt;my part stays &lt;b&gt;open&lt;/b&gt;&quot;]
+  Q --&gt; E[&quot;&lt;b&gt;If I chose copyleft&lt;/b&gt;&lt;br/&gt;&lt;i&gt;GPL-3.0, EUPL-1.2&lt;/i&gt;&lt;br/&gt;━━━━━━━━&lt;br/&gt;Others may distribute it&lt;br/&gt;inside a product only if&lt;br/&gt;that is &lt;b&gt;open source&lt;/b&gt; too&quot;]
+
+   classDef green fill:#e6ffe6,stroke:#2b8a3e,stroke-width:2px,color:#1b4332;
+   classDef amber fill:#fff3bf,stroke:#f08c00,stroke-width:2px,color:#5c3c00;
+   classDef yellow fill:#fff9db,stroke:#f59f00,stroke-width:2px,color:#5c3c00;
+   classDef dashed_red fill:#ffe3e3,stroke:#adb5bd,stroke-width:2px,stroke-dasharray: 5 5,color:#000000;
+   classDef white fill:#f8f9fa,stroke:#adb5bd,stroke-width:2px,color:#212529;
+
+   class D green;
+   class W amber;
+   class E yellow;
+   class B dashed_red;
+   class A,C,Q white;
+        </div><p>Four rules of thumb:</p>
+<ul class="simple">
+<li><p><strong>Commercial does not mean closed source.</strong> Every open-source license lets companies use and sell your code. The families differ in whether they must also share the source code.</p></li>
+<li><p><strong>Copyleft only applies when you share the code.</strong> Running modified GPL code on your own machine or cluster creates no obligations. With AGPL and EUPL, letting others use it online, for example through a web service, can count as sharing too.</p></li>
+<li><p><strong>“Weak” copyleft still has conditions.</strong> If you ship an LGPL library with a closed-source product, users must still be able to modify and debug that library.</p></li>
+<li><p><strong>Copyleft licenses often don’t mix.</strong> Code under two different copyleft licenses may not be combinable.</p></li>
+</ul>
+<p>None of the families is better than the others. They fit different goals.</p>
+</section>
+<section id="five-steps-to-license-your-code">
+<h2>Five steps to license your code<a class="headerlink" href="#five-steps-to-license-your-code" title="Link to this heading"></a></h2>
+<section id="step-1-check-that-you-are-allowed-to-decide">
+<h3>Step 1: Check that you are allowed to decide<a class="headerlink" href="#step-1-check-that-you-are-allowed-to-decide" title="Link to this heading"></a></h3>
+<p>If you wrote the code at work, your employer often holds the rights, even though you
+are the author. The rules can be different for research and academic staff, for
+engineering staff (including research software engineers), and for students. They also
+differ between countries and institutions. Look up your institution’s policy on software
+or intellectual property, and check which group you belong to. Many institutions allow
+open-source release.</p>
+<p><strong>Decide early: before you publish, and ideally before you start coding.</strong> Check with your
+employer and get permission to release the code as open source while the project is
+still small. It becomes more complicated later:</p>
+<ul class="simple">
+<li><p>When others contribute, you need their agreement to choose or change the license.</p></li>
+<li><p>When you add libraries or copy in code, their licenses can limit your choice.</p></li>
+</ul>
+</section>
+<section id="step-2-did-you-include-anything-that-belongs-to-others">
+<h3>Step 2: Did you include anything that belongs to others?<a class="headerlink" href="#step-2-did-you-include-anything-that-belongs-to-others" title="Link to this heading"></a></h3>
+<p>Go through the project and look for code that came from somewhere else:</p>
+<table class="wrap-table docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p>You have…</p></th>
+<th class="head text-left"><p>What to do</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p>Only your own code, plus libraries that users install themselves</p></td>
+<td class="text-left"><p>Go to step 3. If a library is GPL, see <a class="reference internal" href="#scenario-5"><span class="xref myst">Scenario 5</span></a> first</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>Code copied from a project under MIT, BSD, or Apache-2.0</p></td>
+<td class="text-left"><p>Keep its copyright notice and license text, then go to step 3</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p>Code copied from a GPL or EUPL project</p></td>
+<td class="text-left"><p><strong>Stop.</strong> It affects your choice: see <a class="reference internal" href="#scenario-4"><span class="xref myst">Scenario 4</span></a></p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>Code copied from Stack Overflow</p></td>
+<td class="text-left"><p>Credit it with a link. For more than a few simple lines, see <a class="reference internal" href="#scenario-4"><span class="xref myst">Scenario 4</span></a></p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p>Code copied from a project with no license</p></td>
+<td class="text-left"><p><strong>Do not use it.</strong> Ask the author, or find an alternative</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>Code that was fully or partly generated by AI</p></td>
+<td class="text-left"><p>Check that it contains no verbatim code from others: see <a class="reference internal" href="#scenario-8"><span class="xref myst">Scenario 8</span></a></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="step-3-pick-a-license">
+<h3>Step 3: Pick a license<a class="headerlink" href="#step-3-pick-a-license" title="Link to this heading"></a></h3>
+<p>If your group, institution, or funder already recommends one, use that. Otherwise,
+start from what you want to happen:</p>
+<table class="wrap-table docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p>You want…</p></th>
+<th class="head text-left"><p>Choose</p></th>
+<th class="head text-left"><p>Full name</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p>Anyone to be able to use it, including in closed-source products</p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">MIT</span></code>, or<br><code class="docutils literal notranslate"><span class="pre">Apache-2.0</span></code> if patents could matter</p></td>
+<td class="text-left"><p>MIT License<br>Apache License 2.0</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>Everyone who shares an improved version to share their changes too</p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">GPL-3.0</span></code> or<br><code class="docutils literal notranslate"><span class="pre">EUPL-1.2</span></code></p></td>
+<td class="text-left"><p>GNU General Public License v3.0<br>European Union Public License 1.2</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p>Changes to your library to stay open, while any program may use it</p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">LGPL-3.0</span></code> or<br><code class="docutils literal notranslate"><span class="pre">MPL-2.0</span></code></p></td>
+<td class="text-left"><p>GNU Lesser General Public License v3.0<br>Mozilla Public License 2.0</p></td>
+</tr>
+</tbody>
+</table>
+<p>Use a standard license and do not change its wording.</p>
+</section>
+<section id="step-4-add-the-license-to-your-repository">
+<h3>Step 4: Add the license to your repository<a class="headerlink" href="#step-4-add-the-license-to-your-repository" title="Link to this heading"></a></h3>
+<p>Put the full text of the license in a file called <code class="docutils literal notranslate"><span class="pre">LICENSE</span></code>, in the top folder of your
+repository. You can copy the text from <a class="reference external" href="https://spdx.org/licenses/">spdx.org/licenses</a>.
+This works wherever your code is stored.</p>
+<p>GitHub and GitLab also have templates for common licenses, so that you do not have to
+copy the text yourself:</p>
+<table class="wrap-table docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p></p></th>
+<th class="head text-left"><p>GitHub</p></th>
+<th class="head text-left"><p>GitLab</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p>1. Create a file</p></td>
+<td class="text-left"><p><strong>Add file</strong>, then <strong>Create new file</strong></p></td>
+<td class="text-left"><p>The plus icon (<strong>+</strong>), then <strong>New file</strong></p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>2. Name it</p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">LICENSE</span></code></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">LICENSE</span></code></p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p>3. Open the templates</p></td>
+<td class="text-left"><p><strong>Choose a license template</strong></p></td>
+<td class="text-left"><p><strong>Apply a template</strong></p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>4. Select your license</p></td>
+<td class="text-left"><p>Pick it from the list</p></td>
+<td class="text-left"><p>Pick it from the list, or type part of its full name in <strong>Filter</strong></p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p>5. Save it</p></td>
+<td class="text-left"><p><strong>Review and submit</strong>, then <strong>Commit changes</strong></p></td>
+<td class="text-left"><p><strong>Commit changes</strong></p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check the name in the copyright line before you save.</strong> Some licenses, such as MIT, have
+a line for the year and the copyright holder. The template may fill in your own name, but
+the holder may be your institution (see step 1). If so, change the name.</p>
+<p><strong>Good habit:</strong> files are often copied without the rest of the project. Add two lines at
+the top of your main files, so that the license travels with them:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># SPDX-FileCopyrightText: 2026 Author Name &lt;author@institute.eu&gt;</span>
+<span class="c1"># SPDX-License-Identifier: MIT</span>
+</pre></div>
+</div>
+<p>Replace the year, the name, and <code class="docutils literal notranslate"><span class="pre">MIT</span></code> with your own. For more information, see
+<a class="reference external" href="software-licensing-compliance.md"><span class="xref myst">Applying a license and checking compliance</span></a>, which
+explains these tags and how to check them automatically.</p>
+</section>
+<section id="step-5-check-it-and-keep-it-true">
+<h3>Step 5: Check it, and keep it true<a class="headerlink" href="#step-5-check-it-and-keep-it-true" title="Link to this heading"></a></h3>
+<p>Check that your platform recognizes the license. GitHub shows its name on the main page
+of the repository. GitLab shows it when you open the <code class="docutils literal notranslate"><span class="pre">LICENSE</span></code> file.</p>
+<p>Go back to step 2 whenever you add code that someone else, or an AI tool, wrote.</p>
+</section>
+</section>
+<section id="exercise">
+<h2>Exercise<a class="headerlink" href="#exercise" title="Link to this heading"></a></h2>
+<div class="admonition-licensing-1-add-a-license-to-a-repository-10-min exercise important admonition" id="exercise-0">
+<p class="admonition-title">Licensing-1: Add a license to a repository (10 min)</p>
+<p>Use a repository of your own, or create an empty one for practice.</p>
+<ol class="arabic simple">
+<li><p>Go through steps 1 to 3 for your project. Did you have to stop anywhere?</p></li>
+<li><p>Add the license by following step 4.</p></li>
+<li><p>Does your platform recognize the license (step 5)?</p></li>
+</ol>
+<div class="admonition-solution solution important dropdown admonition" id="solution-0">
+<p class="admonition-title">Solution</p>
+<p>You should see the name of the license, for example “MIT License”. If you do not, check
+that the file is called <code class="docutils literal notranslate"><span class="pre">LICENSE</span></code>, that it is in the top folder, and that the license
+text has not been changed.</p>
+<p>If you had to stop in step 1 or 2, you have found the question to solve before you
+publish. That is a good result: it is much easier to fix now than after others have
+started to use the code.</p>
+</div>
+</div>
+</section>
+<section id="do-i-need-to-read-more">
+<h2>Do I need to read more?<a class="headerlink" href="#do-i-need-to-read-more" title="Link to this heading"></a></h2>
+<p><strong>Probably not</strong>, if you got through step 2 without being sent to a scenario, and none
+of these fits you.</p>
+<p><strong>Yes, if you code with AI:</strong></p>
+<ul class="simple">
+<li><p>I use AI to assist my coding: <a class="reference internal" href="#scenario-8"><span class="xref myst">Scenario 8</span></a></p></li>
+<li><p>I generate code with AI: <a class="reference internal" href="#scenario-8"><span class="xref myst">Scenario 8</span></a></p></li>
+<li><p>I have AI agents that maintain a code base for me: <a class="reference internal" href="#scenario-8"><span class="xref myst">Scenario 8</span></a>, and <a class="reference external" href="software-licensing-compliance.md"><span class="xref myst">automatic license checks</span></a>, since you may not see every change yourself</p></li>
+</ul>
+<p><strong>Yes, if you share more than source code:</strong></p>
+<ul class="simple">
+<li><p>I publish container images: <a class="reference internal" href="#scenario-7"><span class="xref myst">Scenario 7</span></a></p></li>
+<li><p>I share datasets or trained models: <a class="reference internal" href="#scenario-9"><span class="xref myst">Scenario 9</span></a></p></li>
+</ul>
+<p>Terms are explained in the <a class="reference external" href="software-licensing-glossary.md"><span class="xref myst">glossary</span></a>.</p>
+<div class="admonition-keypoints keypoints admonition" id="keypoints-0">
+<p class="admonition-title">Keypoints</p>
+<ul class="simple">
+<li><p>No license means nobody else may use your code.</p></li>
+<li><p>Check who holds the rights, and choose a license before you publish.</p></li>
+<li><p>Know where your code came from, including code written by AI tools.</p></li>
+<li><p>Pick a standard license that fits your goal, and put it in a file called <code class="docutils literal notranslate"><span class="pre">LICENSE</span></code>.</p></li>
+</ul>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../social-coding/" class="btn btn-neutral float-left" title="Social coding" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../software-citation/" class="btn btn-neutral float-right" title="Software citation" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright CodeRefinery contributors.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
