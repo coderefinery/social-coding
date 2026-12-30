@@ -122,7 +122,7 @@ Free-form answers:
 ## Comparing sharing papers and sharing code
 
 ```{figure} img/sharing-papers.jpg
-:alt: Image shows that we are motivated sharing our published papers since we get rewarded with academic credit in form of citations
+:alt: Hand-drawn diagram showing a central PAPER shared outward to two other papers labeled IDEA A and IDEA B, with CITE arrows returning from both to the central paper.
 
 Citation as one form of academic credit to motivate sharing papers.
 ```
@@ -133,7 +133,7 @@ Sharing papers and academic credit:
 - Nobody actively tries to limit the reach of their papers.
 
 ```{figure} img/sharing-code.jpg
-:alt: Getting improvements back and also getting citations can motivate us to share code
+:alt: Hand-drawn diagram with ME in the center and OTHERS on both sides: shared CODE flows left and right to others who build new work on top of it, with IMPROVEMENTS flowing back from the left and a CITE? arrow returning from the right.
 
 Different ways we can benefit from sharing code.
 ```
@@ -256,7 +256,7 @@ This can be now reconnected to Question 4 (above).
 ## How our work connects to the work of others
 
 ```{figure} img/in-out.jpg
-:alt: Our work depends on ideas, articles, data, and software
+:alt: Hand-drawn flow diagram showing OTHERS on the left supplying IDEAS, ARTICLES, DATA, and SOFTWARE into YOUR WORK in the center, and YOUR WORK supplying the same four outputs to OTHERS on the right, with curved CITATION/CREDIT arrows returning upstream in both steps.
 
 Whether and what we can share depends on how we obtained the components.
 ```

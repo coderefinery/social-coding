@@ -88,7 +88,7 @@ It depends. We need to consider the AI system as a whole, the training data, the
 
 Depending on what you are going to share, there might be things to consider beyond the license.
 
-For example **large language models** are often shared with open source software licenses, on **HuggingFace** which is like a GitHub/GitLab for AI models (see for example the [OLMO model](https://huggingface.co/allenai/OLMo-7B)). Many so-called *open-source* models are actually just *open-weights* models: only the trained neural network weights are shared, while the training data, training code, and full documentation are often kept private. This lack of transparency raises concerns about reproducibility and accountability and this phenomenon is sometimes called **"open washing"** ([ref](https://dl.acm.org/doi/abs/10.1145/3630106.3659005)). Models are also shared with a **model card** which is a documentation tool for transparency that provide a comprehensive snapshot of a model’s characteristics and ethical considerations (see [Ch.8 Glerean 2025](https://www.edpb.europa.eu/our-work-tools/our-documents/support-pool-experts-projects/fundamentals-secure-ai-systems-personal_en)).
+For example **large language models** are often shared with open source software licenses, on **HuggingFace** which is like a GitHub/GitLab for AI models (see for example the [OLMO model](https://huggingface.co/allenai/OLMo-7B)). Many so-called *open-source* models are actually just *open-weights* models: only the trained neural network weights are shared, while the training data, training code, and full documentation are often kept private. This lack of transparency raises concerns about reproducibility and accountability and this phenomenon is sometimes called **"open washing"** ([Liesenfeld & Dingemanse, 2024](https://dl.acm.org/doi/abs/10.1145/3630106.3659005)). Models are also shared with a **model card** which is a documentation tool for transparency that provide a comprehensive snapshot of a model’s characteristics and ethical considerations (see [Ch.8 Glerean 2025](https://www.edpb.europa.eu/our-work-tools/our-documents/support-pool-experts-projects/fundamentals-secure-ai-systems-personal_en)).
 
 **What about ethics? What about liability?**
 
@@ -110,9 +110,9 @@ Large models can memorize and unintentionally reveal parts of their training dat
 
 - [The Turing way](https://github.com/alan-turing-institute/the-turing-way/)
 - [Illustrations from the Turing Way book dashes](https://zenodo.org/record/3332808)
-- [Reproduciblity syllabus](http://lorenabarba.com/blog/barbagroup-reproducibility-syllabus/)
+- [Reproducibility syllabus](http://lorenabarba.com/blog/barbagroup-reproducibility-syllabus/)
 - The [reproducible research data analysis platform](http://www.reana.io/)
-- Good talks on open reproducible research can be found [here](http://inundata.org/talks/index.html).
+- [Talks on open reproducible research (inundata.org)](http://inundata.org/talks/index.html)
 - ["FAIR is not fair enough"](https://danielskatzblog.wordpress.com/2017/06/22/fair-is-not-fair-enough/)
 - ["A FAIRer future"](https://www.nature.com/articles/s41567-019-0624-3)
 - ["Top 10 FAIR Data & Software Things"](https://librarycarpentry.org/Top-10-FAIR/) are brief guides that can be used by the research community to understand how they can make their research (data and software) more FAIR.
@@ -120,5 +120,4 @@ Large models can memorize and unintentionally reveal parts of their training dat
 - [Publishing research software](https://libguides.mit.edu/software) A MIT libraries webpage on why to publish software, where to publish software, and how to make software citable.
 - [Software Quality Checklist](https://technical-reference.readthedocs.io/en/latest/quality/software-checklist.html)
 - [MolSSI Best Practice Guides](http://molssi.org/education/best-practices/)
-- [Five recommendations for fair software](https://fair-software.eu/)
 - [Awesome Research Software Registries](https://github.com/NLeSC/awesome-research-software-registries)

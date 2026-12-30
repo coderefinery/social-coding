@@ -11,7 +11,7 @@
 ## Is putting software on GitHub/GitLab/... publishing?
 
 ```{figure} img/turing-way/8-fair-principles.jpg
-:alt: FAIR principles
+:alt: Illustration of the four FAIR principles with researchers assembling puzzle pieces on a layered structure: Findable (persistent signpost), Accessible (open lock with key for meaningful interaction), Interoperable (two laptops exchanging data), and Reusable (complete puzzle block with full disclosure).
 :width: 70%
 
 FAIR principles. (c) [Scriberia](http://www.scriberia.co.uk) for [The Turing Way](https://the-turing-way.netlify.com), CC-BY.
@@ -24,6 +24,23 @@ Is it enough to make the code public for the code to remain **findable and acces
   Get a persistent identifier (PID) such as DOI in addition to sharing the
   code publicly, by using services like [Zenodo](https://zenodo.org) or
   similar services.
+
+```{admonition} FAIR for Research Software (FAIR4RS)
+The FAIR4RS Principles adapt the original FAIR data principles to improve the **Findability, Accessibility, Interoperability, and Reusability** of research software. They provide guidelines to make research software more open, discoverable, citable, and reusable, which supports reproducibility and open science. The summary below condenses the principles introduced in [Barker, Michelle, et al. "Introducing the FAIR Principles for research software." Scientific Data 9.1 (2022): 622](https://www.nature.com/articles/s41597-022-01710-x).
+
+- **Findable**: Software should have a globally unique and persistent identifier
+  (e.g. clear versioning of releases, DOI from Zenodo when depositing a software release, software metadata in a citation file).
+- **Accessible**: Software and metadata should be retrievable using open protocols
+  (e.g. downloading from GitHub or Zenodo).
+- **Interoperable**: Software should use open formats and standards to work with other tools
+  (e.g. input/output files in CSV, dependencies listed in `requirements.txt` or `environment.yml`, configuration files in YAML).
+- **Reusable**: Software should have clear licensing, documentation, and provenance
+  (e.g. a standard license and a `README` with usage instructions, authors listed with ORCIDs).
+
+There are great resources to self-evaluate the *FAIRness* of your research software:
+- [FAIR Software Checklist](https://fairsoftwarechecklist.net/) which provides a questionnaire and even a badge of how FAIR the software is
+- [FAIR Software NL](https://fair-software.nl/) highlights with nice visuals the five most important elements of FAIR4RS (1. Publicly accessible repository with version control; 2. License; 3. Software registry; 4. Software citation file; 5. Software quality checklist)
+```
 
 
 ## How to make your software citable
@@ -78,9 +95,22 @@ More about `CITATION.cff` files:
 ## Papers with focus on scientific software
 
 Where can I publish papers which are primarily focused on my scientific
-software?  Great list/summary is provided in this blog post: ["In which
-journals should I publish my software?" (Neil P. Chue
-Hong)](https://www.software.ac.uk/top-tip/which-journals-should-i-publish-my-software)
+software? Several open-access venues specialize in or welcome research software
+publications, including:
+
+- [Open Research Europe (ORE)](https://ore.eu/): an open-access publishing
+  platform supported by the European Commission and partner research funders,
+  with open peer review and open data, software, and code guidelines.
+- [Journal of Open Source Software (JOSS)](https://joss.theoj.org/): a
+  developer-friendly, open-access journal for short research software papers
+  with open peer review on GitHub.
+- [Journal of Open Research Software (JORS)](https://openresearchsoftware.metajnl.com/):
+  a peer-reviewed journal publishing short software metapapers describing
+  reusable research software.
+
+A broader list and comparison of software-friendly journals is provided in the
+Software Sustainability Institute guide: ["In which journals should I publish
+my software?" (Neil P. Chue Hong)](https://www.software.ac.uk/top-tip/which-journals-should-i-publish-my-software).
 
 
 ## How to cite software
@@ -109,21 +139,3 @@ software citation examples):
 - Identifier
 - Version
 - Type
-
-
-```{admonition} FAIR for Research Software (FAIR4RS) 
-The FAIR4RS Principles adapt the original FAIR data principles to improve the **Findability, Accessibility, Interoperability, and Reusability** of research software. They provide guidelines to make research software more open, discoverable, citable, and reusable, which supports reproducibility and open science. The summary of the FAIR4RS below is a compressed version of the principles listed in [Barker, Michelle, et al. "Introducing the FAIR Principles for research software." Scientific Data 9.1 (2022): 622](https://www.nature.com/articles/s41597-022-01710-x).
-
-- **Findable**: Software should have a globally unique and persistent identifier  
-  (e.g. clear versioning of releases, DOI from Zenodo when depositing a software release, software metadata in citation file).
-- **Accessible**: Software and metadata should be retrievable using open protocols  
-  (e.g. downloading from GitHub or Zenodo).
-- **Interoperable**: Software should use open formats and standards to work with other tools  
-  (e.g. input/output files in CSV, dependencies listed in `requirements.txt` or `environment.yml`, configuration files in yaml).
-- **Reusable**: Software should have clear licensing, documentation, and provenance  
-  (e.g. a standard license and a `README` with usage instructions, authors listed with ORCIDs).
-
-There are great resources to self-evaluate the *FAIRness* of your research software:
-- [FAIR Software Checklist](https://fairsoftwarechecklist.net/) which provides a questionnaire and even a badge of how FAIR the software is
-- [FAIR Software NL](https://fair-software.nl/) highlights with nice visuals the five most important elemnts of FAIR4RS (1. Public accessible repository with version control; 2. License; 3. Software registry; 4. Software citation file; 5. Software quality checklist)
-```
